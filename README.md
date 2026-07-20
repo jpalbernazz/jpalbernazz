@@ -46,4 +46,4 @@ Desenvolvida com Next.js, React, TypeScript, Tailwind CSS, Node.js, Express e Po
 
 ## Contato
 
-- [LinkedIn](COLOQUE_AQUI_SUA_URL_DO_LINKEDIN)
+- [LinkedIn](https://www.linkedin.com/in/jpalbernaz/)
