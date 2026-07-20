@@ -1,16 +1,49 @@
-## Hi there 👋
+# Olá, eu sou João Pedro 👋
 
-<!--
-**jpalbernazz/jpalbernazz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou Analista de Desenvolvimento e Sustentação, com atuação full stack e maior foco em desenvolvimento front-end.
 
-Here are some ideas to get you started:
+Atualmente, trabalho na evolução de uma plataforma EdTech que envolve site, backend, painel administrativo e aplicativo do aluno. Minha trajetória na área começou no suporte, o que me ajudou a desenvolver uma visão próxima dos usuários, das regras de negócio e do produto.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+### Front-end
+
+- React
+- Next.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- Zustand
+- Redux
+
+### Back-end e banco de dados
+
+- Node.js
+- NestJS
+- Express
+- APIs REST
+- PostgreSQL
+- Sequelize
+
+### Ferramentas e práticas
+
+- Git e GitHub
+- Jest
+- GitHub Actions
+- SEO técnico
+- Acessibilidade Web
+- Design responsivo
+
+## Projeto em destaque
+
+### TaskFlow
+
+Aplicação full stack para gestão de tarefas e projetos, com autenticação, dashboard, calendário, prioridades, gerenciamento de perfil e API REST.
+
+Desenvolvida com Next.js, React, TypeScript, Tailwind CSS, Node.js, Express e PostgreSQL.
+
+[Ver repositório](https://github.com/jpalbernazz/task-flow)
+
+## Contato
+
+- [LinkedIn](COLOQUE_AQUI_SUA_URL_DO_LINKEDIN)
